@@ -36,92 +36,136 @@
 </header>
 
 <section id="pt" lang="pt-BR">
-  <p class="muted">Última atualização: 18 de novembro de 2026</p>
+  <p class="muted">Última atualização: 16 de dezembro de 2026</p>
 
-  <div class="summary"><strong>Resumo:</strong> o Vagalume não pede cadastro, não exibe anúncios, não usa ferramentas de rastreamento ou análise e <strong>não coleta, não envia e não compartilha nenhum dado pessoal</strong>. O seu progresso fica salvo somente no seu aparelho.</div>
+  <div class="summary"><strong>Resumo:</strong> o Vagalume não exibe anúncios e não usa ferramentas de rastreamento ou análise. Jogando sozinho, <strong>nada sai do seu aparelho</strong>. Só se você usar o <strong>multijogador</strong> (o Poste do Encontro, no Refúgio) o jogo cria uma conta anônima e guarda o seu <strong>apelido</strong> e o número de partidas e vitórias. Durante a partida, o jogo conversa direto com o aparelho do outro jogador, que pode ver o seu <strong>endereço de IP</strong>.</div>
 
   <h2>1. Quem somos</h2>
-  <p>O jogo <strong>Vagalume: A Noite Mais Longa</strong> é desenvolvido pela <strong>Ananin Studio</strong>, um estúdio independente do Brasil. Esta política vale para as versões do jogo para Android (Google Play), PC (Steam) e navegador.</p>
+  <p>O jogo <strong>Vagalume: A Noite Mais Longa</strong> é desenvolvido pela <strong>Ananin Studio</strong>, um estúdio independente do Brasil, que é a controladora dos dados descritos aqui. Esta política vale para as versões do jogo para Android (Google Play), PC (Steam) e navegador.</p>
 
-  <h2>2. Dados que o jogo salva no seu aparelho</h2>
+  <h2>2. Dados que ficam só no seu aparelho</h2>
   <p>Para você continuar de onde parou, o jogo guarda no próprio aparelho:</p>
   <ul>
     <li>seu progresso: brasas, guardiões e fantasias liberados, melhorias, conquistas, recordes e estatísticas de partidas;</li>
     <li>suas preferências: idioma, volume, zoom, vibração e outras opções.</li>
   </ul>
-  <p>Esses dados <strong>não são enviados para a Ananin Studio nem para ninguém</strong>. Eles não identificam você e ficam apenas no armazenamento local do jogo. Você pode apagá-los a qualquer momento em <em>Opções → Apagar progresso</em>, ou desinstalando o jogo.</p>
+  <p>Esses dados <strong>não são enviados para a Ananin Studio nem para ninguém</strong>. Você pode apagá-los a qualquer momento em <em>Opções → Apagar progresso</em>, ou desinstalando o jogo.</p>
 
-  <h2>3. Permissões no Android</h2>
+  <h2>3. Multijogador (opcional)</h2>
+  <p>O multijogador só é usado se você abrir o <strong>Poste do Encontro</strong>, no Refúgio. Nesse caso:</p>
   <ul>
-    <li><strong>Internet:</strong> usada apenas para abrir o perfil da Ananin Studio no Instagram quando você toca nesse botão. O jogo funciona totalmente sem internet e não envia dados por ela.</li>
+    <li><strong>Conta anônima:</strong> o jogo cria uma conta sem e-mail, sem senha e sem nome real, identificada por um código aleatório guardado no seu aparelho.</li>
+    <li><strong>Apelido:</strong> o nome que você escolhe. Ele aparece para os jogadores com quem você joga. Não use seu nome completo nem dados pessoais no apelido.</li>
+    <li><strong>Partidas e vitórias:</strong> quantas partidas em rede você jogou e venceu.</li>
+    <li><strong>Salas:</strong> o código da sua sala, se ela é pública ou privada, o modo escolhido e quem participou. As salas são apagadas automaticamente em até 2 dias.</li>
+    <li><strong>Endereço de IP:</strong> durante uma partida, os dois aparelhos se conectam diretamente (tecnologia WebRTC) para o jogo responder mais rápido. Por isso, o aparelho do outro jogador recebe o seu endereço de IP, como acontece em muitos jogos online. Para abrir essa conexão, o jogo consulta servidores públicos do Google e da Cloudflare, que também veem o seu IP. Se a conexão direta não for possível, os dados da partida passam pelo nosso servidor.</li>
+    <li><strong>O que é trocado na partida:</strong> posição, vida, luz, guardião, fantasia, golpes e cartas. Não há chat, voz nem troca de arquivos.</li>
+  </ul>
+  <p>Esses dados são usados <strong>só para fazer o multijogador funcionar</strong> (encontrar partidas, juntar os jogadores e mostrar o resultado), com base na execução do serviço que você pediu ao abrir o multijogador. Não são vendidos, não são usados para publicidade e não são compartilhados com ninguém além do outro jogador e dos serviços listados no item 5.</p>
+  <p>Os dados do multijogador ficam no <strong>Supabase</strong>, nosso provedor de servidor, em servidores nos Estados Unidos. A conexão é sempre criptografada.</p>
+
+  <h2>4. Permissões no Android</h2>
+  <ul>
+    <li><strong>Internet:</strong> usada para o multijogador e para abrir o perfil da Ananin Studio no Instagram quando você toca nesse botão. Jogando sozinho, o jogo funciona sem internet.</li>
     <li><strong>Vibração:</strong> usada para a vibração durante o jogo. Pode ser desligada nas opções.</li>
   </ul>
   <p>O jogo não acessa localização, câmera, microfone, contatos, fotos, arquivos nem identificadores de publicidade.</p>
 
-  <h2>4. Serviços de terceiros</h2>
-  <p>O jogo não inclui SDKs de anúncios, análise ou redes sociais. Alguns serviços externos podem tratar dados por conta própria, de acordo com as políticas deles:</p>
+  <h2>5. Serviços de terceiros</h2>
+  <p>O jogo não inclui SDKs de anúncios, análise ou redes sociais. Estes serviços tratam dados de acordo com as políticas deles:</p>
   <ul>
+    <li><strong>Supabase</strong> (servidor do multijogador: conta anônima, apelido, salas e partidas): <a href="https://supabase.com/privacy" rel="noopener">Política de Privacidade da Supabase</a>.</li>
+    <li><strong>Google e Cloudflare</strong> (servidores públicos que ajudam a abrir a conexão direta da partida; recebem só o endereço de IP): <a href="https://policies.google.com/privacy" rel="noopener">Google</a> e <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare</a>.</li>
     <li><strong>Google Play</strong> (download, pagamento e atualizações no Android): <a href="https://policies.google.com/privacy" rel="noopener">Política de Privacidade do Google</a>.</li>
     <li><strong>Steam</strong> (versão para PC, incluindo conquistas da Steam): <a href="https://store.steampowered.com/privacy_agreement/" rel="noopener">Política de Privacidade da Valve</a>.</li>
     <li><strong>Instagram</strong> (somente se você tocar no link do estúdio, que abre fora do jogo): <a href="https://privacycenter.instagram.com/policy" rel="noopener">Política de Privacidade da Meta</a>.</li>
   </ul>
 
-  <h2>5. Crianças</h2>
-  <p>Como o jogo não coleta dados pessoais de ninguém, também não coleta dados de crianças. O link para o Instagram abre fora do jogo.</p>
+  <h2>6. Por quanto tempo guardamos</h2>
+  <ul>
+    <li>Salas: apagadas automaticamente em até 2 dias.</li>
+    <li>Conta anônima, apelido, partidas e vitórias: enquanto você usar o multijogador, ou até você pedir para apagar (item 8).</li>
+    <li>O endereço de IP não é guardado pelo jogo depois da partida.</li>
+  </ul>
 
-  <h2>6. Seus direitos (LGPD)</h2>
-  <p>A Lei Geral de Proteção de Dados (Lei nº 13.709/2018) garante seus direitos sobre dados pessoais. Como a Ananin Studio não recebe nem guarda dados pessoais dos jogadores, não há dados nossos sobre você para acessar, corrigir ou excluir. Os dados salvos no seu aparelho estão sob o seu controle, como descrito no item 2.</p>
+  <h2>7. Crianças</h2>
+  <p>O jogo é livre para todas as idades. O multijogador não tem chat nem troca de mensagens: o único dado que outro jogador vê é o apelido (e, tecnicamente, o endereço de IP durante a partida). Responsáveis podem simplesmente não abrir o Poste do Encontro; jogando sozinho, nenhum dado sai do aparelho.</p>
 
-  <h2>7. Mudanças nesta política</h2>
-  <p>Se o jogo passar a usar algum recurso que trate dados (por exemplo, salvamento na nuvem ou anúncios), esta página será atualizada <strong>antes</strong> dessa versão ser publicada, com a nova data no topo.</p>
+  <h2>8. Seus direitos (LGPD) e como apagar seus dados</h2>
+  <p>A Lei Geral de Proteção de Dados (Lei nº 13.709/2018) garante que você pode confirmar se tratamos seus dados, acessá-los, corrigi-los e pedir que sejam apagados. O apelido pode ser trocado a qualquer momento no Poste do Encontro. Para apagar a sua conta do multijogador e tudo o que está ligado a ela, mande uma mensagem para o contato do item 10 com o seu apelido; a exclusão é feita em até 15 dias. Apagar o progresso do jogo ou desinstalá-lo também desliga a conta deste aparelho.</p>
 
-  <h2>8. Contato</h2>
-  <p>Dúvidas sobre privacidade: Instagram <a href="https://www.instagram.com/ananinstudio/" rel="noopener">@ananinstudio</a>.</p>
+  <h2>9. Mudanças nesta política</h2>
+  <p>Se o jogo passar a tratar outros dados, esta página será atualizada <strong>antes</strong> dessa versão ser publicada, com a nova data no topo.</p>
+
+  <h2>10. Contato</h2>
+  <p>Dúvidas e pedidos sobre privacidade: Instagram <a href="https://www.instagram.com/ananinstudio/" rel="noopener">@ananinstudio</a>.</p>
 </section>
 
 <section id="en" lang="en">
   <h1>Privacy Policy</h1>
-  <p class="muted">Last updated: November 18, 2026</p>
+  <p class="muted">Last updated: December 16, 2026</p>
 
-  <div class="summary"><strong>Summary:</strong> Vagalume requires no account, shows no ads, uses no tracking or analytics tools and <strong>does not collect, send or share any personal data</strong>. Your progress is saved only on your device.</div>
+  <div class="summary"><strong>Summary:</strong> Vagalume shows no ads and uses no tracking or analytics tools. When you play alone, <strong>nothing leaves your device</strong>. Only if you use <strong>multiplayer</strong> (the Meeting Post, in the Refuge) does the game create an anonymous account and store your <strong>nickname</strong> and your number of matches and wins. During a match the game talks directly to the other player's device, which can see your <strong>IP address</strong>.</div>
 
   <h2>1. Who we are</h2>
-  <p><strong>Vagalume: The Longest Night</strong> is developed by <strong>Ananin Studio</strong>, an independent studio from Brazil. This policy covers the Android (Google Play), PC (Steam) and web versions of the game.</p>
+  <p><strong>Vagalume: The Longest Night</strong> is developed by <strong>Ananin Studio</strong>, an independent studio from Brazil, which is the controller of the data described here. This policy covers the Android (Google Play), PC (Steam) and web versions of the game.</p>
 
-  <h2>2. Data saved on your device</h2>
+  <h2>2. Data kept only on your device</h2>
   <p>So you can pick up where you left off, the game stores on your device:</p>
   <ul>
     <li>your progress: embers, unlocked guardians and costumes, upgrades, achievements, records and run statistics;</li>
     <li>your preferences: language, volume, zoom, vibration and other options.</li>
   </ul>
-  <p>This data is <strong>never sent to Ananin Studio or anyone else</strong>. It does not identify you and stays only in the game's local storage. You can erase it at any time in <em>Options → Erase progress</em>, or by uninstalling the game.</p>
+  <p>This data is <strong>never sent to Ananin Studio or anyone else</strong>. You can erase it at any time in <em>Options → Erase progress</em>, or by uninstalling the game.</p>
 
-  <h2>3. Android permissions</h2>
+  <h2>3. Multiplayer (optional)</h2>
+  <p>Multiplayer is only used if you open the <strong>Meeting Post</strong> in the Refuge. In that case:</p>
   <ul>
-    <li><strong>Internet:</strong> used only to open Ananin Studio's Instagram profile when you tap that button. The game works fully offline and sends no data.</li>
+    <li><strong>Anonymous account:</strong> the game creates an account with no email, no password and no real name, identified by a random code stored on your device.</li>
+    <li><strong>Nickname:</strong> the name you choose. It is shown to the players you play with. Do not use your full name or personal details as a nickname.</li>
+    <li><strong>Matches and wins:</strong> how many online matches you played and won.</li>
+    <li><strong>Rooms:</strong> your room code, whether it is public or private, the chosen mode and who took part. Rooms are deleted automatically within 2 days.</li>
+    <li><strong>IP address:</strong> during a match, the two devices connect directly (WebRTC) so the game responds faster. Because of this, the other player's device receives your IP address, as in many online games. To open this connection the game asks public servers run by Google and Cloudflare, which also see your IP. If a direct connection is not possible, match data goes through our server.</li>
+    <li><strong>What is exchanged in a match:</strong> position, health, light, guardian, costume, hits and cards. There is no chat, voice or file sharing.</li>
+  </ul>
+  <p>This data is used <strong>only to make multiplayer work</strong> (finding matches, connecting players and showing results), to provide the service you asked for by opening multiplayer. It is not sold, not used for advertising and not shared with anyone other than the other player and the services listed in section 5.</p>
+  <p>Multiplayer data is stored by <strong>Supabase</strong>, our server provider, on servers in the United States. The connection is always encrypted.</p>
+
+  <h2>4. Android permissions</h2>
+  <ul>
+    <li><strong>Internet:</strong> used for multiplayer and to open Ananin Studio's Instagram profile when you tap that button. When playing alone, the game works offline.</li>
     <li><strong>Vibration:</strong> used for in-game haptic feedback. It can be turned off in the options.</li>
   </ul>
   <p>The game does not access location, camera, microphone, contacts, photos, files or advertising identifiers.</p>
 
-  <h2>4. Third-party services</h2>
-  <p>The game includes no advertising, analytics or social media SDKs. Some external services may process data on their own, under their own policies:</p>
+  <h2>5. Third-party services</h2>
+  <p>The game includes no advertising, analytics or social media SDKs. These services process data under their own policies:</p>
   <ul>
+    <li><strong>Supabase</strong> (multiplayer server: anonymous account, nickname, rooms and matches): <a href="https://supabase.com/privacy" rel="noopener">Supabase Privacy Policy</a>.</li>
+    <li><strong>Google and Cloudflare</strong> (public servers that help open the direct match connection; they receive only the IP address): <a href="https://policies.google.com/privacy" rel="noopener">Google</a> and <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare</a>.</li>
     <li><strong>Google Play</strong> (download, payment and updates on Android): <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</li>
     <li><strong>Steam</strong> (PC version, including Steam achievements): <a href="https://store.steampowered.com/privacy_agreement/" rel="noopener">Valve Privacy Policy</a>.</li>
     <li><strong>Instagram</strong> (only if you tap the studio link, which opens outside the game): <a href="https://privacycenter.instagram.com/policy" rel="noopener">Meta Privacy Policy</a>.</li>
   </ul>
 
-  <h2>5. Children</h2>
-  <p>Since the game collects no personal data from anyone, it collects none from children. The Instagram link opens outside the game.</p>
+  <h2>6. How long we keep data</h2>
+  <ul>
+    <li>Rooms: deleted automatically within 2 days.</li>
+    <li>Anonymous account, nickname, matches and wins: while you use multiplayer, or until you ask us to delete them (section 8).</li>
+    <li>The game does not keep your IP address after the match.</li>
+  </ul>
 
-  <h2>6. Your rights</h2>
-  <p>Ananin Studio does not receive or keep any personal data from players, so we hold no data about you to access, correct or delete. The data saved on your device is under your control, as described in section 2.</p>
+  <h2>7. Children</h2>
+  <p>The game is suitable for all ages. Multiplayer has no chat or messaging: the only data another player sees is the nickname (and, technically, the IP address during a match). Parents can simply not open the Meeting Post; when playing alone, no data leaves the device.</p>
 
-  <h2>7. Changes to this policy</h2>
-  <p>If the game ever starts using a feature that processes data (for example, cloud saves or ads), this page will be updated <strong>before</strong> that version is released, with the new date at the top.</p>
+  <h2>8. Your rights and how to delete your data</h2>
+  <p>You can ask whether we process your data, access it, correct it and have it deleted. You can change your nickname at any time at the Meeting Post. To delete your multiplayer account and everything linked to it, message the contact in section 10 with your nickname; deletion is done within 15 days. Erasing your game progress or uninstalling the game also disconnects the account from that device.</p>
 
-  <h2>8. Contact</h2>
-  <p>Privacy questions: Instagram <a href="https://www.instagram.com/ananinstudio/" rel="noopener">@ananinstudio</a>.</p>
+  <h2>9. Changes to this policy</h2>
+  <p>If the game starts processing other data, this page will be updated <strong>before</strong> that version is released, with the new date at the top.</p>
+
+  <h2>10. Contact</h2>
+  <p>Privacy questions and requests: Instagram <a href="https://www.instagram.com/ananinstudio/" rel="noopener">@ananinstudio</a>.</p>
 </section>
 </main>
 </body>
